@@ -71,6 +71,39 @@ body {
         height: 140px;
     }
 }
+    .badge-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin: 25px auto;
+}
+
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.badge-row a {
+  display: inline-block;
+  line-height: 0;
+}
+
+.pixel-badge {
+  width: 88px;
+  height: 31px;
+  image-rendering: pixelated;
+  border: none;
+  transition: transform 0.1s ease;
+}
+
+.pixel-badge:hover {
+  transform: scale(1.06);
+}
 main {
     flex: 1;
 }
